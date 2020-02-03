@@ -1,0 +1,10 @@
+# Software
+* [CAMotics](https://camotics.org/)
+* [PlanetCNC](https://planet-cnc.com/software/)
+* [Universal Gcode Sender](https://winder.github.io/ugs_website/)
+* [LinuxCNC](http://linuxcnc.org/)
+* [CNCjs](https://github.com/cncjs/cncjs)
+* [cncjs from npm](https://cnc.js.org/)
+* [CNCjs Electron App](https://github.com/cncjs/cncjs/wiki/Electron-App)
+* [jscut](http://jscut.org/)
+> [source](https://all3dp.com/2/cnc-router-software-find-the-tool-for-you/)
